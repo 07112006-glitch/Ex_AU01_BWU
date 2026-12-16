@@ -6,7 +6,7 @@ const uint8_t BUZZER_PIN = 9;
 const uint8_t GREEN_LED_PIN = 10;
 const uint8_t RED_LED_PIN = 11;
 
-const int SOIL_DRY_THRESHOLD = 600;
+const int SOIL_DRY_THRESHOLD = 350;
 
 const bool RELAY_ACTIVE_LOW = true;
 const bool RUN_SELF_TEST = true;
@@ -14,7 +14,7 @@ const bool RUN_SELF_TEST = true;
 const unsigned long SWITCH_DEBOUNCE_MS = 30;
 const unsigned long STATUS_PRINT_MS = 1000;
 const unsigned long MAX_WATER_MS = 5000;
-const unsigned long REWATER_DELAY_MS = 30000;
+const unsigned long REWATER_DELAY_MS = 10000;
 
 const uint8_t RELAY_ON_LEVEL = RELAY_ACTIVE_LOW ? LOW : HIGH;
 const uint8_t RELAY_OFF_LEVEL = RELAY_ACTIVE_LOW ? HIGH : LOW;
